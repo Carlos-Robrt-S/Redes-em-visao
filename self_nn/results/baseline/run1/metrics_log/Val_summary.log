@@ -1,21 +1,21 @@
 === Resumo de Métricas (Val) ===
-Média Loss (épocas):     1.2272
-Média Acurácia (épocas): 0.6867
+Média Loss (épocas):     1.1946
+Média Acurácia (épocas): 0.6944
 
 --- Métricas Globais ---
-Precision (macro):    0.7048 | (weighted): 0.7048
-Recall    (macro):    0.7022 | (weighted): 0.7022
-F1-Score  (macro):    0.7027 | (weighted): 0.7027
+Precision (macro):    0.7186 | (weighted): 0.7186
+Recall    (macro):    0.7194 | (weighted): 0.7194
+F1-Score  (macro):    0.7185 | (weighted): 0.7185
 
 --- Métricas por Classe ---
 Classe        Precision     Recall   F1-Score  Suporte
-airplane         0.7362     0.7200     0.7280      500
-automobile       0.8173     0.8500     0.8333      500
-bird             0.5839     0.6400     0.6107      500
-cat              0.4877     0.5160     0.5015      500
-deer             0.6797     0.6240     0.6507      500
-dog              0.6141     0.5760     0.5944      500
-frog             0.7726     0.7680     0.7703      500
-horse            0.7381     0.7440     0.7410      500
-ship             0.8581     0.7620     0.8072      500
-truck            0.7597     0.8220     0.7896      500
+airplane         0.7318     0.7420     0.7368      500
+automobile       0.8138     0.8480     0.8306      500
+bird             0.6477     0.6360     0.6418      500
+cat              0.5309     0.5320     0.5315      500
+deer             0.6744     0.7000     0.6869      500
+dog              0.6813     0.5900     0.6324      500
+frog             0.7911     0.7800     0.7855      500
+horse            0.7336     0.7820     0.7570      500
+ship             0.8048     0.8000     0.8024      500
+truck            0.7762     0.7840     0.7801      500
