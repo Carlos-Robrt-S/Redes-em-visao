@@ -1,0 +1,4 @@
+approach,experiment,run,val_acc,test_acc,test_loss,total_params,trainable_params,train_time_s,test_inference_ms_per_image
+CNN própria,batch_norm,run1,0.7788,0.7778,1.093,601210,601210,2112.6997,2.6304
+ResNet18,resnet18_full,run1,0.9508,0.9474,0.2076,11181642,11181642,1510.8172,3.0557
+MobileNetV2,mobilenet_v2_full,run1,0.9514,0.9463,0.2247,2236682,2236682,1838.8407,3.3026
