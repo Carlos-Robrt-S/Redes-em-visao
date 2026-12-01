@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\caption{Resultados no conjunto de validação (melhor run de cada experimento).}
+\label{tab:validacao}
+\begin{tabular}{llrrrrr}
+\toprule
+Abordagem & Configuração & Acc. val. (\%) & Treino$-$val. (p.p.) & Parâmetros & Treináveis & Tempo (min) \\
+\midrule
+CNN própria & Baseline & 71,94 & 20,71 & 600.990 & 600.990 & 28,3 \\
+CNN própria & BatchNorm & 77,88 & 19,39 & 601.210 & 601.210 & 35,2 \\
+CNN própria & Mais filtros & 73,60 & 21,38 & 1.248.370 & 1.248.370 & 51,6 \\
+CNN própria & GAP & 69,08 & 0,90 & 49.790 & 49.790 & 27,8 \\
+\midrule
+ResNet18 & frozen & 88,98 & 0,95 & 11.181.642 & 5.130 & 11,2 \\
+ResNet18 & partial & 94,50 & 4,79 & 11.181.642 & 8.398.858 & 11,6 \\
+ResNet18 & full & 95,08 & 4,54 & 11.181.642 & 11.181.642 & 25,2 \\
+ResNet18 & scratch & 84,00 & 13,72 & 11.181.642 & 11.181.642 & 25,1 \\
+\midrule
+MobileNetV2 & frozen & 88,70 & -0,25 & 2.236.682 & 12.810 & 10,9 \\
+MobileNetV2 & partial & 94,36 & 5,27 & 2.236.682 & 1.694.154 & 12,0 \\
+MobileNetV2 & full & 95,14 & 4,00 & 2.236.682 & 2.236.682 & 30,6 \\
+MobileNetV2 & scratch & 85,20 & 11,63 & 2.236.682 & 2.236.682 & 29,6 \\
+\bottomrule
+\end{tabular}
+\end{table}

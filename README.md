@@ -61,7 +61,7 @@ As camadas de BatchNorm das partes congeladas são mantidas em modo de avaliaç�
 ## Protocolo experimental
 
 - **Divisão dos dados**: as 50.000 imagens de treino do CIFAR-10 são divididas uma única vez, de forma estratificada, em **45.000 para treino** e **5.000 para validação** (seed fixa). As **10.000 imagens de teste** só são usadas na avaliação final.
-- **Pré-processamento**: redimensionamento bicúbico para `224x224`. Normalização com média e desvio do CIFAR-10 na CNN própria e no `scratch`, e com os do ImageNet nos modelos pré-treinados. Não há _data augmentation_.
+- **Pré-processamento**: redimensionamento bicúbico para `224x224`. Normalização com média e desvio do CIFAR-10 (calculados após o redimensionamento) em todos os modelos, inclusive nos pré-treinados. Não há _data augmentation_.
 - **Seleção de modelos**: em cada execução é salvo o modelo da época com maior acurácia de validação; a melhor configuração de cada abordagem também é escolhida pela validação.
 - **Reprodutibilidade**: seeds fixadas (`random`, NumPy e PyTorch) para inicialização dos pesos, Dropout e embaralhamento dos dados. Pequenas variações entre execuções podem ocorrer devido a operações não determinísticas da GPU.
 
@@ -73,7 +73,7 @@ As camadas de BatchNorm das partes congeladas são mantidas em modo de avaliaç�
 | Otimizador          | AdamW (weight decay 0,01) | AdamW (weight decay 0,01)                             |
 | Taxa de aprendizado | 1e-3                      | 1e-3 (`frozen`, `scratch`) / 1e-4 (`partial`, `full`) |
 | Batch               | 64                        | 64                                                    |
-| Épocas              | `HYPER_PARAMS["EPOCHS"]`  | `TRANSFER_HYPER_PARAMS["EPOCHS"]`                     |
+| Épocas              | 50                        | 20                                                    |
 
 A taxa de aprendizado menor em `partial` e `full` evita destruir os pesos pré-treinados; menos épocas no transfer learning se justificam pela convergência mais rápida dos modelos pré-treinados.
 
@@ -83,10 +83,10 @@ A taxa de aprendizado menor em `partial` e `full` evita destruir os pesos pré-t
 
 Todos os comandos devem ser executados **na raiz do projeto**. No Windows, use o **Git Bash**.
 
-1. **Clone o repositório** (na branch de trabalho):
+1. **Clone o repositório**:
 
    ```bash
-   git clone -b feat/etapa-2 https://github.com/Carlos-Robrt-S/Redes-em-visao.git
+   git clone https://github.com/Carlos-Robrt-S/Redes-em-visao.git
    cd Redes-em-visao
    ```
 

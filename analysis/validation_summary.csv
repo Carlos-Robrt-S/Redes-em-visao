@@ -1,0 +1,13 @@
+group,experiment,run,strategy,epochs,lr,best_epoch,val_acc,train_acc_at_best,gap_at_best,gap_at_end,min_val_loss_epoch,total_params,trainable_params,train_time_min,epoch_time_s,inference_ms_per_image,device
+CNN própria,baseline,run1,-,50,0.001,31,0.7194,0.9265,0.2071,0.2361,9,600990,600990,28.3092,33.971,0.7762,cuda
+CNN própria,batch_norm,run1,-,50,0.001,47,0.7788,0.9727,0.1939,0.1988,8,601210,601210,35.2117,42.254,0.7018,cuda
+CNN própria,wide,run1,-,50,0.001,31,0.736,0.9498,0.2138,0.2391,7,1248370,1248370,51.5754,61.8904,0.7225,cuda
+CNN própria,gap,run1,-,50,0.001,48,0.6908,0.6998,0.009,0.0272,48,49790,49790,27.7504,33.3005,0.6909,cuda
+ResNet18,resnet18_frozen,run1,frozen,20,0.001,9,0.8898,0.8993,0.0095,0.0172,10,11181642,5130,11.1614,33.4843,0.7385,cuda
+ResNet18,resnet18_partial,run1,partial,20,0.0001,3,0.945,0.9929,0.0479,0.0605,2,11181642,8398858,11.627,34.8811,0.6268,cuda
+ResNet18,resnet18_full,run1,full,20,0.0001,14,0.9508,0.9962,0.0454,0.055,2,11181642,11181642,25.1803,75.5409,0.7099,cuda
+ResNet18,resnet18_scratch,run1,scratch,20,0.001,13,0.84,0.9772,0.1372,0.1588,6,11181642,11181642,25.0972,75.2916,0.7542,cuda
+MobileNetV2,mobilenet_v2_frozen,run1,frozen,20,0.001,20,0.887,0.8845,-0.0025,-0.0025,12,2236682,12810,10.8729,32.6187,0.7832,cuda
+MobileNetV2,mobilenet_v2_partial,run1,partial,20,0.0001,20,0.9436,0.9963,0.0527,0.0527,3,2236682,1694154,12.0471,36.1412,0.7292,cuda
+MobileNetV2,mobilenet_v2_full,run1,full,20,0.0001,19,0.9514,0.9914,0.04,0.0497,3,2236682,2236682,30.6473,91.942,0.7788,cuda
+MobileNetV2,mobilenet_v2_scratch,run1,scratch,20,0.001,20,0.852,0.9683,0.1163,0.1163,11,2236682,2236682,29.5617,88.685,0.7422,cuda
